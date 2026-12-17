@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://qr-nova-zeta.vercel.app/sitemap.xml
