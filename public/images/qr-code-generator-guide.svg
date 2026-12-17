@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="38" x2="1080" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF9EF"/><stop offset="1" stop-color="#F2E6D4"/></linearGradient>
+    <linearGradient id="sun" x1="530" y1="140" x2="790" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#F5C542"/><stop offset="1" stop-color="#F2E6D4"/></linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="38" fill="url(#bg)"/>
+  <circle cx="972" cy="126" r="130" fill="#F5C542" fill-opacity=".22"/>
+  <circle cx="176" cy="602" r="164" fill="#5A010E" fill-opacity=".05"/>
+  <rect x="414" y="90" width="372" height="540" rx="54" fill="#5A010E"/>
+  <rect x="432" y="110" width="336" height="500" rx="38" fill="#FFFDF8"/>
+  <rect x="548" y="128" width="104" height="10" rx="5" fill="#5A010E" fill-opacity=".18"/>
+  <rect x="478" y="176" width="244" height="244" rx="18" fill="url(#sun)"/>
+  <g fill="#5A010E">
+    <path d="M502 200h66v66h-66zm12 12v42h42v-42zM632 200h66v66h-66zm12 12v42h42v-42zM502 330h66v66h-66zm12 12v42h42v-42z" fill-rule="evenodd"/>
+    <path d="M585 204h20v20h-20zm30 0h12v34h-12zm-30 30h22v18h-22zm31 18h26v14h-26zm-55 28h22v22h-22zm27 4h16v38h-16zm24-1h24v18h-24zm45 10h25v20h-25zm-105 43h18v31h-18zm31-2h22v20h-22zm31 24h19v16h-19zm27-2h17v35h-17zm30-4h20v18h-20z"/>
+  </g>
+  <rect x="478" y="448" width="244" height="16" rx="8" fill="#5A010E" fill-opacity=".1"/>
+  <rect x="478" y="479" width="180" height="12" rx="6" fill="#5A010E" fill-opacity=".08"/>
+  <rect x="478" y="520" width="112" height="42" rx="21" fill="#5A010E"/>
+  <g font-family="Arial,sans-serif" font-weight="700" fill="#5A010E">
+    <text x="128" y="210" font-size="28">ONE CODE</text><text x="128" y="249" font-size="21" font-weight="400">Many ways to connect</text>
+    <text x="838" y="342" font-size="24">Website</text><text x="838" y="408" font-size="24">Wi-Fi</text><text x="838" y="474" font-size="24">Text</text><text x="838" y="540" font-size="24">Contact</text>
+  </g>
+  <g stroke="#5A010E" stroke-opacity=".24" stroke-width="3"><path d="M270 235h96q48 0 48 48v55"/><path d="M770 340h36q22 0 22-22v-2"/><path d="M770 404h42q16 0 16 16v2"/><path d="M770 465h42q16 0 16 16v2"/><path d="M770 528h42q16 0 16 16v2"/></g>
+  <g fill="#F5C542" stroke="#5A010E" stroke-width="3"><circle cx="414" cy="338" r="8"/><circle cx="826" cy="316" r="8"/><circle cx="828" cy="422" r="8"/><circle cx="828" cy="483" r="8"/><circle cx="828" cy="546" r="8"/></g>
+</svg>
