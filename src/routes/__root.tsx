@@ -77,6 +77,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "google-site-verification", content: "Je8pot75SPI-yHbZPmnczctPbfYo60jGBe_KsxnBdAE" },
       { title: "QR NOVA – Free Online QR Code Generator" },
       { name: "description", content: "Create free, high-quality QR codes online for websites, Wi-Fi, text, email, phone numbers and contacts." },
       { name: "author", content: "QR NOVA" },
